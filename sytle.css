@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Libertinus+Serif+Display&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.cabecario_menu{
+    padding: 2% 0% 0% 0%;
+}
+
+.cabecario_menu_logo {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.cabecario_menu_logo img{
+    height: 100px;
+    width: auto;
+}
+
+
+.cabecario_menu_link{
+    font-family: "Krona one",sans-serif;
+    color: #4c7cc4;
+    padding: 40px;
+    font-size: medium;
+    text-decoration: none;
+}
+
+Body{
+
+    background-color: #0b1011;
+    color: #aea8ca;
+}
+
+
+.titulo-destaque{
+    color:#cbd7e7;
+}
+
+
+.apresentacao{
+    display: flex;
+    width: 100%;
+    gap: 40px;
+}
+
+.requesitos{
+    font-size: large;
+    font-family: "Montserrat",sans-serif;
+    text-align: left;
+    flex-wrap: wrap;
+    padding: 50px;
+    font-size: large;
+}
+
+
+.apresentacao_conteudo_titulo{
+    margin-top: 55px;
+    margin-bottom: 35px;
+    font-size: xx-large;
+    font-family: "Krona one",sans-serif;
+
+}
+
+
+.apresentacao_conteudo_texto{
+    font-size: x-large;
+    font-family: "Montserrat",sans-serif;
+}
+
+.apresentacao_links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 30px;
+    font-family: "Montserrat",sans-serif;
+    gap:  32px;
+    font-size: medium;
+}
+
+
+.apresentacao_links_link{   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid #ae99ac;
+    width: 200px;
+    text-align: center;
+    background-color:#6d7d9a;
+    border-radius: 25px;
+    padding: 16px 0;
+    font-size: 25px;
+    text-decoration: none;
+    color: antiquewhite;
+    margin: 50px;
+}                                               
+
+.apresentacao_links_link:hover{
+    background-color: #3a4b62 ;
+    transform: scale(1.05);
+    transition: 0.5s;
+    border: 2px solid  #92a1c3;
+}
+
+
+.apresentacao_imagem_img{
+    margin-top: 80px;
+    margin-right: 450px;
+    height: 480px;
+    width: auto;
+    
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.rodape{
+    padding: 24px;
+    background-color: #090d0e;
+    color:#4c7cc4 ;
+    text-align: center;
+    font-weight: 400;
+    margin-top: 100px;
+    font-size: small;
+    font-family: "Montserrat",sans-serif;
+
+}
+.produtos-container {
+     display: grid;
+    grid-template-columns: repeat(4, 1fr);
+     gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+
+.produto-section {
+    background-color: #0b1011;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.produto-imagem{
+    height: 250px;
+    width: auto;
+}
+
+.produto-descricao {
+    margin: 10px 0;
+}
+
+.produto-valor {
+    font-weight: bold;
+    color: #e63946;
+}
+
+.contatos{
+    font-size: large;
+    font-family: "Montserrat",sans-serif;
+}
+.produtos-destaque {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.destaque-card {
+    background: rgba(40, 40, 60, 0.9);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    border: 2px solid #2d4059;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+.destaque-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+    border-color: #e94560;
+}
+.destaque-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(135deg, #e94560, #ff7b9c);
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.destaque-titulo {
+    font-size: 1.8rem;
+    color: #ff7b9c;
+    margin-bottom: 1rem;
+    text-align: center;
+    font-weight: 700;
+    border-bottom: 2px solid #2d4059;
+    padding-bottom: 0.5rem;
+}
+        
+.destaque-lista {
+    list-style: none;
+    margin: 1.5rem 0;
+    flex-grow: 1;
+}
+        
+.destaque-lista li {
+    margin-bottom: 0.8rem;
+    padding-left: 2rem;
+    position: relative;
+    font-size: 1rem;
+}
+        
+.destaque-lista li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #4CAF50;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.preco-container {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+.preco-label {
+    font-size: 0.9rem;
+    color: #b0b0b0;
+    margin-bottom: 0.5rem;
+}
+        
+.preco-valor {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #e94560;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+ }
+        
+.preco-info {
+    font-size: 0.8rem;
+    color: #4CAF50;
+    margin-top: 0.3rem;
+    font-weight: 600;
+}
+        
+.btn-comprar {
+    background: linear-gradient(135deg, #e94560, #ff7b9c);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(233, 69, 96, 0.3);
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+    margin-top: 1rem;
+}
+        
+.btn-comprar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(233, 69, 96, 0.5);
+}
